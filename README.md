@@ -32,12 +32,6 @@
   <img src="https://streak-stats.demolab.com/?user=kafeel007&theme=tokyonight&hide_border=true" alt="Kafeel's GitHub streak" />
 </p>
 
-## 🔥 Featured Projects
-
-- 🤖 **StatGenius AI** — An AI-powered statistical learning assistant prototype. ([source](https://github.com/kafeel007/statgenius-ai))
-- 🌐 **MINZZ AI** — Imagine Anything. Create Everything. ([source](https://github.com/kafeel007/kafeel007.github.io))
-- 💼 **Personal Portfolio** — My developer portfolio, built with HTML, CSS and vanilla JavaScript. ([live](https://kafeel007.github.io/portfolio/) · [source](https://github.com/kafeel007/portfolio))
-
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/kafeel007
